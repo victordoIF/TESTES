@@ -1,1 +1,44 @@
+name: Testes da Aula 12
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'aula12/**'
+      - '.github/workflows/testes.yml'
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: aula12
+
+    steps:
+      - name: Baixar o repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Instalar navegador
+        run: npx playwright install --with-deps chrome
+
+      - name: Executar teste Playwright
+        env:
+          SEM_JANELA: '1'
+        run: npm run exemplo:playwright
+
+      - name: Salvar evidencia
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-playwright
+          path: aula12/evidencia.png
 
