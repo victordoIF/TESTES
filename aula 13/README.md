@@ -44,7 +44,7 @@ Anote cada ciclo:
 | 4 | Multa diária de livro reservado | Sim | Adicionei um if para cobrar R$ 2,00 por dia de atraso em livros reservados | não |
 | 5 | Limite da multa de livro reservado | Sim | Limitei a multa de livros reservados a R$ 20,00 | não |
 | 6 | Validação de dias negativos | Sim | Adicionei um if com RangeError quando os dias de atraso são negativos | não |
-
+| 7 | Validação de dias não inteiros | Sim | Utilizei Number.isInteger para lançar RangeError quando os dias de atraso não são inteiros | não |
 
 
 ## Parte 2

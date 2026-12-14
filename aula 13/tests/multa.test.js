@@ -35,4 +35,10 @@ describe("calcularMulta", () => {
         diasAtraso: -1
     })).toThrow(RangeError);
   });
+
+  test("dias de atraso nao inteiros geram erro", () => {
+    expect(() => calcularMulta({
+        diasAtraso: 2.5
+    })).toThrow(RangeError);
+  });
 });

@@ -7,6 +7,10 @@ export function calcularMulta({ diasAtraso, reserva = false }) {
         throw new RangeError("Dias de atraso não podem ser negativos");
     }
 
+    if (!Number.isInteger(diasAtraso)) {
+        throw new RangeError("Dias de atraso devem ser inteiros");
+    }
+
     if (reserva) {
         const multaReserva = diasAtraso * 2;
 
