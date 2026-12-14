@@ -8,7 +8,7 @@ test("adiciona uma tarefa", async ({ page }) => {
   await campo.fill("Estudar testes");
   await campo.press("Enter");
 
-  await expect(page.getByTestId("todo-item")).toHaveText(["Estudar java"]);
+  await expect(page.getByTestId("todo-item")).toHaveText(["Estudar testes"]);
 
   await page.screenshot({
   path: "evidencia.png"
