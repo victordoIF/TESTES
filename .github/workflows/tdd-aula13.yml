@@ -1,0 +1,35 @@
+name: TDD - Aula 13
+
+on:
+  push:
+    paths:
+      - 'aula 13/**'
+      - '.github/workflows/tdd-aula13.yml'
+  pull_request:
+    paths:
+      - 'aula 13/**'
+      - '.github/workflows/tdd-aula13.yml'
+  workflow_dispatch:
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: "aula 13"
+
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Executar testes
+        run: npm test

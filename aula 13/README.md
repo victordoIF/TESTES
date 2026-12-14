@@ -48,9 +48,19 @@ Anote cada ciclo:
 | 8 | tolerância de dois dias para livros comuns | sim | ajustei os testes anteriores e implementei a tolerância de dois dias para livros comuns, mantendo as regras dos livros reservados | não |
 | final | refatoração do código | não se aplica | unifiquei as validações e simplifiquei os cálculos utilizando Math.min e Math.max. os 11 testes continuaram passando | sim |
 
-## Parte 2
+## Parte 2 — Mudança de requisito
 
-**Só leia quando o professor avisar.** A regra nova será apresentada na aula.
+**R6.** Livros comuns possuem dois dias de tolerância.
+A multa começa a ser cobrada a partir do terceiro dia
+de atraso. Livros reservados não possuem tolerância.
+
+## Resultado final
+
+- 6 regras de negócio implementadas.
+- 8 ciclos de TDD realizados.
+- 11 testes aprovados.
+- Refatoração concluída sem falhas nos testes.
+- Evidências disponíveis na pasta `evidencias`.
 
 ## Desafio
 
