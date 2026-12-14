@@ -29,4 +29,10 @@ describe("calcularMulta", () => {
         reserva: true
     })).toBe(20);
   });
+
+  test("dias de atraso negativos geram erro", () => {
+    expect(() => calcularMulta({
+        diasAtraso: -1
+    })).toThrow(RangeError);
+  });
 });

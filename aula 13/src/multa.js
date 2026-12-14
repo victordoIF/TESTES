@@ -2,6 +2,11 @@
 // Escreva o código AQUI, sempre DEPOIS de um teste vermelho.
 
 export function calcularMulta({ diasAtraso, reserva = false }) {
+
+    if (diasAtraso < 0) {
+        throw new RangeError("Dias de atraso não podem ser negativos");
+    }
+
     if (reserva) {
         const multaReserva = diasAtraso * 2;
 
