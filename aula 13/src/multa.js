@@ -21,7 +21,11 @@ export function calcularMulta({ diasAtraso, reserva = false }) {
         return multaReserva;
     }
 
-    const multa = diasAtraso * 0.5;
+    if (diasAtraso <= 2) {
+        return 0;
+    }
+
+    const multa = (diasAtraso - 2) * 0.5;
 
     if (multa > 10) {
         return 10;

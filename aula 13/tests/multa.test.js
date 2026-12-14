@@ -9,11 +9,11 @@ describe("calcularMulta", () => {
   });
 
   test("livro comum cobra multa por dia de atraso", () => {
-    expect(calcularMulta({ diasAtraso: 3 })).toBe(1.5);
+    expect(calcularMulta({ diasAtraso: 3 })).toBe(0.5);
   });
 
   test("livro comum tem limite maximo da multa", () => {
-    expect(calcularMulta({ diasAtraso: 21 })).toBe(10);
+    expect(calcularMulta({ diasAtraso: 23 })).toBe(10);
   });
 
   test("livro reservado cobra 2 reais por dia de atraso", () => {
@@ -40,5 +40,24 @@ describe("calcularMulta", () => {
     expect(() => calcularMulta({
         diasAtraso: 2.5
     })).toThrow(RangeError);
+  });
+
+  test("livro comum com um dia de atraso nao tem multa", () => {
+    expect(calcularMulta({ diasAtraso: 1 })).toBe(0);
+  });
+
+  test("livro comum com dois dias de atraso nao tem multa", () => {
+      expect(calcularMulta({ diasAtraso: 2 })).toBe(0);
+  });
+
+  test("livro comum com 21 dias de atraso cobra 9.50", () => {
+      expect(calcularMulta({ diasAtraso: 21 })).toBe(9.5);
+  });
+
+  test("livro reservado nao possui tolerancia", () => {
+      expect(calcularMulta({
+          diasAtraso: 1,
+          reserva: true
+      })).toBe(2);
   });
 });

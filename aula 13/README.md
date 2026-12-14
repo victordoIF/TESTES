@@ -40,12 +40,12 @@ Anote cada ciclo:
 |---|---|---|---|---|
 | 1 | devolução no prazo não tem multa | sim | `return 0` | não |
 | 2 | livro comum cobra multa por dia de atraso | sim | `return diasAtraso * 0.5` | não |
-| 3 | livro comum tem limite maximo da multa | sim | Limitei a multa a 10 reais usando if | não |
-| 4 | Multa diária de livro reservado | Sim | Adicionei um if para cobrar R$ 2,00 por dia de atraso em livros reservados | não |
-| 5 | Limite da multa de livro reservado | Sim | Limitei a multa de livros reservados a R$ 20,00 | não |
-| 6 | Validação de dias negativos | Sim | Adicionei um if com RangeError quando os dias de atraso são negativos | não |
-| 7 | Validação de dias não inteiros | Sim | Utilizei Number.isInteger para lançar RangeError quando os dias de atraso não são inteiros | não |
-
+| 3 | livro comum tem limite maximo da multa | sim | limitei a multa a 10 reais usando if | não |
+| 4 | multa diária de livro reservado | sim | adicionei um if para cobrar R$ 2,00 por dia de atraso em livros reservados | não |
+| 5 | limite da multa de livro reservado | sim | limitei a multa de livros reservados a R$ 20,00 | não |
+| 6 | validação de dias negativos | sim | adicionei um if com RangeError quando os dias de atraso são negativos | não |
+| 7 | validação de dias não inteiros | sim | utilizei Number.isInteger para lançar RangeError quando os dias de atraso não são inteiros | não |
+| 8 | tolerância de dois dias para livros comuns | sim | ajustei os testes anteriores e implementei a tolerância de dois dias para livros comuns, mantendo as regras dos livros reservados | não |
 
 ## Parte 2
 
