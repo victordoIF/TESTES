@@ -46,6 +46,7 @@ Anote cada ciclo:
 | 6 | validação de dias negativos | sim | adicionei um if com RangeError quando os dias de atraso são negativos | não |
 | 7 | validação de dias não inteiros | sim | utilizei Number.isInteger para lançar RangeError quando os dias de atraso não são inteiros | não |
 | 8 | tolerância de dois dias para livros comuns | sim | ajustei os testes anteriores e implementei a tolerância de dois dias para livros comuns, mantendo as regras dos livros reservados | não |
+| final | refatoração do código | não se aplica | unifiquei as validações e simplifiquei os cálculos utilizando Math.min e Math.max. os 11 testes continuaram passando | sim |
 
 ## Parte 2
 
