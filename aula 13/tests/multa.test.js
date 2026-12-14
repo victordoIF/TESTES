@@ -23,4 +23,10 @@ describe("calcularMulta", () => {
     })).toBe(6);
   });
 
+  test("livro reservado tem limite maximo da multa", () => {
+    expect(calcularMulta({
+        diasAtraso: 11,
+        reserva: true
+    })).toBe(20);
+  });
 });

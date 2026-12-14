@@ -42,6 +42,7 @@ Anote cada ciclo:
 | 2 | livro comum cobra multa por dia de atraso | sim | `return diasAtraso * 0.5` | não |
 | 3 | livro comum tem limite maximo da multa | sim | Limitei a multa a 10 reais usando if | não |
 | 4 | Multa diária de livro reservado | Sim | Adicionei um if para cobrar R$ 2,00 por dia de atraso em livros reservados | Não |
+| 5 | Limite da multa de livro reservado | Sim | Limitei a multa de livros reservados a R$ 20,00. | Não |
 
 
 
